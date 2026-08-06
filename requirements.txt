@@ -1,0 +1,10 @@
+# Phase-RAG dependencies.
+# Tested on Python 3.10 / CUDA 12 / a single H100.
+
+torch>=2.0
+chronos-forecasting>=1.4.1   # provides BaseChronosPipeline for Chronos-Bolt
+transformers>=4.40,<5
+numpy>=1.24
+pandas>=2.0
+scikit-learn>=1.2     # StandardScaler
+tqdm>=4.65
